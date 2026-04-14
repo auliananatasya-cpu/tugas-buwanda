@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Latihan Markup</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+
+    <!-- JS -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+
+    <script>
+      $(document).ready(function(){
+        $(".slider").bxSlider();
+      });
+    </script>
+</head>
+
+<body>
+
+    <!-- SLIDER -->
+    <div class="slider">
+      <img src="https://www.diykamera.com/wp-content/uploads/2017/07/Cara-Memotret-Landscape.png">
+      <img src="https://media.greatbigphotographyworld.com/wp-content/uploads/2022/04/Portrait-vs-Landscape-Featured-Image-3.jpg">
+    </div>
+
+    <div id="wrapper">
+
+        <div id="header">
+            <img src="https://www.google.com/imgres?q=ariona%20logo&imgurl=https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1588937293%2F254810_212958325402553_212957858735933_690668_5405351_n_400x400.jpg&imgrefurl=https%3A%2F%2Fx.com%2Fariona_net&docid=nWItbwvlwpl4cM&tbnid=SMlrzwWmtA-TrM&vet=12ahUKEwj59ay34-yTAxXxTmwGHWGGKvwQnPAOegQIGxAB..i&w=400&h=400&hcb=2&itg=1&ved=2ahUKEwj59ay34-yTAxXxTmwGHWGGKvwQnPAOegQIGxAB" width="50" alt="logo" />
+            <ul id="menu-utama">
+                <li><a href="">HOME</a></li>
+                <li><a href="">TUTORIAL</a></li>
+                <li><a href="">VIDEO</a></li>
+            </ul>
+            <form>
+                <input type="text" name="search" />
+            </form>
+        </div>
+
+        <div id="daftar-artikel">
+
+            <div class="artikel">
+                <img src="https://www.finansialku.com/lifestyle/perbedaan-gaya-kepemimpinan-bill-gates-microsoft-dan-steve-jobs-apple/" width="200" alt="Gambar Artikel" />
+                <h1>Gates vs Jobs</h1>
+                <b>Feb 12, 2007</b> <b>Views : 3,487,497</b>
+                <p>Bill Gates and Steve Jobs square off in the clean white virtual world of the iconic Mac ads</p>
+                <a href="">Watch This</a>
+            </div>
+
+            <div class="artikel">
+                <img src="https://www.inc.com/jeff-haden/the-trillion-dollar-myth-steve-jobs-bill-gates-cult-of-intimidating-emotional-leader.html" width="200" alt="Gambar Artikel" />
+                <h1>Gates vs Jobs</h1>
+                <b>Feb 12, 2007</b> <b>Views : 3,487,497</b>
+                <p>Bill Gates and Steve Jobs square off in the clean white virtual world of the iconic Mac ads</p>
+                <a href="">Watch This</a>
+            </div>
+
+        </div>
+
+        <div id="sidebar">
+            <h2>Who we are?</h2>
+            <p>Ariona.net adalah tempat anda berbagi pengetahuan seputar webdesign dan web development serta segala informasi yang berhubungan dengan internet</p>
+
+            <h2>Artikel berdasarkan kategori</h2>
+            <ul>
+                <li><a href="">HTML dan CSS</a></li>
+                <li><a href="">Javascript</a></li>
+                <li><a href="">Photoshop</a></li>
+                <li><a href="">Inspirasi</a></li>
+                <li><a href="">Berita</a></li>
+                <li><a href="">Off Topic</a></li>
+            </ul>
+        </div>
+
+        <div id="footer">
+            <p>ariona.net copyright 2012 by Ariona, Rian</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
